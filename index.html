@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo de RPG - O que é RPG</title>
+    <meta name="description" content="Guia completo explicando o que é RPG, tipos, sistemas e como começar a jogar">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#8B5CF6",
+                        secondary: "#7C3AED",
+                        accent: "#F59E0B",
+                        dark: "#1F2937"
+                    },
+                    fontFamily: {
+                        'fantasy': ['Cinzel', 'serif'],
+                        'sans': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-gradient-to-br from-purple-50 to-indigo-100 font-sans">
+    <!-- Header -->
+    <header class="bg-dark text-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
+                        <i class="fas fa-dice-d20 text-white"></i>
+                    </div>
+                    <span class="text-2xl font-fantasy font-bold">RPG Guia</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#o-que-e" class="text-gray-300 hover:text-white transition-colors duration-200 font-medium">O que é RPG</a>
+                    <a href="#tipos" class="text-gray-300 hover:text-white transition-colors duration-200 font-medium">Tipos</a>
+                    <a href="#sistemas" class="text-gray-300 hover:text-white transition-colors duration-200 font-medium">Sistemas</a>
+                    <a href="#como-jogar" class="text-gray-300 hover:text-white transition-colors duration-200 font-medium">Como Jogar</a>
+                    <a href="#jogo" class="text-accent hover:text-yellow-300 transition-colors duration-200 font-medium">Nosso Jogo</a>
+                </div>
+                <button class="md:hidden text-gray-300">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24 bg-gradient-to-r from-dark to-purple-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-fantasy font-bold mb-6">
+                    O Mundo dos
+                    <span class="text-accent">RPGs</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+                    Descubra o universo fascinante dos Role-Playing Games, onde você cria histórias, 
+                    vive aventuras épicas e forja seu próprio destino
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-accent hover:bg-yellow-500 text-dark px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200 transform hover:scale-105">
+                        Começar Aventura
+                    </button>
+                    <button class="border-2 border-white text-white hover:bg-white hover:text-dark px-8 py-4 rounded-lg font-bold text-lg transition-all duration-200">
+                        Explorar Sistemas
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is RPG Section -->
+    <section id="o-que-e" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-fantasy font-bold text-dark mb-6">
+                        O que é <span class="text-primary">RPG</span>?
+                    </h2>
+                    <div class="space-y-4 text-gray-700 leading-relaxed">
+                        <p class="text-lg">
+                            <strong>RPG (Role-Playing Game)</strong> é um tipo de jogo onde os participantes assumem 
+                            papéis de personagens em um mundo imaginário, criando narrativas colaborativas.
+                        </p>
+                        <p>
+                            Diferente de jogos tradicionais, no RPG você não está limitado por regras rígidas. 
+                            Suas escolhas moldam a história, e cada decisão pode levar a consequências únicas.
+                        </p>
+                        <div class="bg-purple-50 border-l-4 border-primary p-4 rounded-r-lg">
+                            <p class="font-semibold text-dark">
+                                "No RPG, você não apenas joga uma história - você a vive, a cria e a transforma com cada ação."
+                            </p>
+                            <img src="1.jpeg" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gradient-to-br from-primary to-purple-600 rounded-2xl p-6 text-white text-center shadow-xl">
+                        <i class="fas fa-users text-4xl mb-4"></i>
+                        <h3 class="font-bold text-lg mb-2">Colaborativo</h3>
+                        <p class="text-sm">Histórias criadas em grupo</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-accent to-yellow-500 rounded-2xl p-6 text-dark text-center shadow-xl">
+                        <i class="fas fa-brain text-4xl mb-4"></i>
+                        <h3 class="font-bold text-lg mb-2">Criativo</h3>
+                        <p class="text-sm">Imaginação sem limites</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl p-6 text-white text-center shadow-xl">
+                        <i class="fas fa-book text-4xl mb-4"></i>
+                        <h3 class="font-bold text-lg mb-2">Narrativo</h3>
+                        <p class="text-sm">Histórias épicas</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-red-500 to-pink-600 rounded-2xl p-6 text-white text-center shadow-xl">
+                        <i class="fas fa-dice text-4xl mb-4"></i>
+                        <h3 class="font-bold text-lg mb-2">Estratégico</h3>
+                        <p class="text-sm">Decisões importantes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of RPG Section -->
+    <section id="tipos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-fantasy font-bold text-dark mb-4">
+                    Tipos de <span class="text-primary">RPG</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Explore os diferentes estilos de RPG disponíveis
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-table text-2xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">RPG de Mesa</h3>
+                    <p class="text-gray-600 mb-4">
+                        O formato clássico, jogado com dados, fichas de personagem e muita imaginação. 
+                        Um narrador conduz a história enquanto os jogadores interpretam seus personagens.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• D&D, Pathfinder, GURPS</li>
+                        <li>• Presencial ou online</li>
+                        <li>• Sessões de 3-6 horas</li>
+                    </ul>
+                    <img src="2.jpeg" alt="">
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-desktop text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">RPG Digital</h3>
+                    <p class="text-gray-600 mb-4">
+                        Jogos eletrônicos que incorporam elementos de RPG. Desenvolvimento de personagem, 
+                        escolhas narrativas e progressão são elementos centrais.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• The Witcher, Skyrim, Fallout</li>
+                        <li>• Single-player ou multiplayer</li>
+                        <li>• Mundo aberto ou linear</li>
+                    </ul>
+                    <img src="3.jpeg" alt="">
+                </div>
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-globe text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-4">MMORPG</h3>
+                    <p class="text-gray-600 mb-4">
+                        Mundos massivos online onde milhares de jogadores interagem simultaneamente. 
+                        Desenvolvimento contínuo de personagem em mundos persistentes.
+                    </p>
+                    <ul class="text-sm text-gray-500 space-y-1">
+                        <li>• World of Warcraft, FFXIV</li>
+                        <li>• Comunidades ativas</li>
+                        <li>• Atualizações constantes</li>
+                        <img src="4.jpeg" alt="">
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Systems Section -->
+    <section id="sistemas" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-fantasy font-bold text-dark mb-4">
+                    Sistemas de <span class="text-primary">RPG</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Conheça os principais sistemas e suas características
+                </p>
+            </div>
+            <div class="max-w-6xl mx-auto">
+                <div class="bg-gradient-to-r from-dark to-purple-800 rounded-2xl p-8 text-white">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-2xl font-fantasy font-bold mb-6">Sistemas Populares</h3>
+                            <div class="space-y-4">
+                                <div class="bg-white/10 rounded-lg p-4">
+                                    <h4 class="font-bold text-lg text-accent mb-2">Dungeons & Dragons</h4>
+                                    <p class="text-gray-300 text-sm">Sistema d20, foco em fantasia medieval, combate tático e exploração</p>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-4">
+                                    <h4 class="font-bold text-lg text-accent mb-2">Pathfinder</h4>
+                                    <p class="text-gray-300 text-sm">Evolução do D&D 3.5, grande customização de personagens</p>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-4">
+                                    <h4 class="font-bold text-lg text-accent mb-2">Call of Cthulhu</h4>
+                                    <p class="text-gray-300 text-sm">Horror cósmico, investigação, sistema d100</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-fantasy font-bold mb-6">Elementos do Sistema</h3>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-white/10 rounded-lg p-4 text-center">
+                                    <i class="fas fa-dice-d20 text-2xl text-accent mb-2"></i>
+                                    <p class="text-sm font-semibold">Mecânica de Dados</p>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-4 text-center">
+                                    <i class="fas fa-user-plus text-2xl text-accent mb-2"></i>
+                                    <p class="text-sm font-semibold">Criação de Personagem</p>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-4 text-center">
+                                    <i class="fas fa-fist-raised text-2xl text-accent mb-2"></i>
+                                    <p class="text-sm font-semibold">Sistema de Combate</p>
+                                </div>
+                                <div class="bg-white/10 rounded-lg p-4 text-center">
+                                    <i class="fas fa-magic text-2xl text-accent mb-2"></i>
+                                    <p class="text-sm font-semibold">Sistema de Magia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Play Section -->
+    <section id="como-jogar" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-fantasy font-bold text-dark mb-4">
+                    Como <span class="text-primary">Começar</span> a Jogar
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Um guia passo a passo para iniciantes no mundo do RPG
+                </p>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">1</div>
+                        <h3 class="text-xl font-bold text-dark mb-4">Escolha um Sistema</h3>
+                        <p class="text-gray-600">
+                            Comece com sistemas amigáveis para iniciantes como D&D 5e ou sistemas mais simples
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">2</div>
+                        <h3 class="text-xl font-bold text-dark mb-4">Crie seu Personagem</h3>
+                        <p class="text-gray-600">
+                            Desenvolva um personagem com personalidade, objetivos e habilidades únicas
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4">3</div>
+                        <h3 class="text-xl font-bold text-dark mb-4">Encontre um Grupo</h3>
+                        <p class="text-gray-600">
+                            Junte-se a amigos ou comunidades online para começar sua aventura
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Game Section -->
+    <section id="jogo" class="py-16 bg-gradient-to-r from-primary to-secondary text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-fantasy font-bold mb-4">
+                    <span class="text-accent">Eternal</span> Chronicles
+                </h2>
+                <p class="text-xl text-gray-200 max-w-2xl mx-auto">
+                    Nosso RPG exclusivo - Uma experiência única de jogo
+                </p>
+            </div>
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6">Sobre o Jogo</h3>
+                        <div class="space-y-4 text-gray-200">
+                            <p>
+                                <strong>Eternal Chronicles</strong> é um RPG inovador que combina elementos de fantasia épica 
+                                com mecânicas modernas de jogo. Desenvolvido para oferecer uma experiência imersiva 
+                                e acessível tanto para novatos quanto veteranos.
+                            </p>
+                            <div class="bg-white/10 rounded-lg p-4">
+                                <h4 class="font-bold text-accent mb-2">Características Principais:</h4>
+                                <ul class="list-disc list-inside space-y-1 text-sm">
+                                    <li>Sistema de progressão dinâmica</li>
+                                    <li>Combate estratégico em tempo real</li>
+                                    <li>Mundo aberto com múltiplas facções</li>
+                                    <li>Customização profunda de personagens</li>
+                                    <li>História não-linear com escolhas impactantes</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
+                        <h4 class="text-xl font-bold mb-4 text-accent">Jogabilidade</h4>
+                        <div class="space-y-3">
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-swords text-accent"></i>
+                                <span>Combate tático com habilidades únicas</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-chess text-accent"></i>
+                                <span>Decisões que alteram o curso da história</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-users text-accent"></i>
+                                <span>Cooperação e competição entre jogadores</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <i class="fas fa-map text-accent"></i>
+                                <span>Exploração de mundos vastos e misteriosos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
+                            <i class="fas fa-dice-d20 text-white"></i>
+                        </div>
+                        <span class="text-2xl font-fantasy font-bold">RPG Guia</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed max-w-md">
+                        Seu portal completo para o mundo dos Role-Playing Games. 
+                        Tutoriais, guias, notícias e comunidade para todos os níveis de experiência.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Navegação</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#o-que-e" class="hover:text-white transition-colors">O que é RPG</a></li>
+                        <li><a href="#tipos" class="hover:text-white transition-colors">Tipos de RPG</a></li>
+                        <li><a href="#sistemas" class="hover:text-white transition-colors">Sistemas</a></li>
+                        <li><a href="#como-jogar" class="hover:text-white transition-colors">Como Jogar</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Comunidade</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-xl">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-xl">
+                            <i class="fab fa-reddit"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors text-xl">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                    <p class="text-sm text-gray-500">
+                        Junte-se à nossa comunidade e compartilhe suas aventuras!
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 RPG Guia. Todos os direitos reservados. | Eternal Chronicles™</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation handling
+        document.addEventListener("DOMContentLoaded", function() {
+            // Smooth scrolling for anchor links
+            const anchorLinks = document.querySelectorAll("a[href^="#"]");
+            anchorLinks.forEach(link => {
+                link.addEventListener("click", function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute("href").substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: "smooth"
+                        });
+                    }
+                });
+            });
+
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector("button.md\\:hidden");
+            const navLinks = document.querySelector(".hidden.md\\:flex");
+
+            mobileMenuButton.addEventListener("click", function() {
+                navLinks.classList.toggle("hidden");
+                navLinks.classList.toggle("flex");
+                navLinks.classList.toggle("flex-col");
+                navLinks.classList.toggle("absolute");
+                navLinks.classList.toggle("top-16");
+                navLinks.classList.toggle("left-0");
+                navLinks.classList.toggle("right-0");
+                navLinks.classList.toggle("bg-dark");
+                navLinks.classList.toggle("p-4");
+                navLinks.classList.toggle("space-y-4");
+            });
+        });
+    </script>
+</body>
+</html>
